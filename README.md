@@ -1,11 +1,11 @@
 # Table of contents
 
-1.[Tokenization in LLM](#tokenization-in-llm)
-1.[Parameters in LLM](#parameters-in-llm)
-1.[Hugging face](#hugging-face)
-1.[RAG](#rag)
-1.[MCP](#mcp)
-1.[Elastic search](#elastic-search)
+1. [Tokenization in LLM](#tokenization-in-llm)
+1. [Parameters in LLM](#parameters-in-llm)
+1. [Hugging face](#hugging-face)
+1. [RAG](#rag)
+1. [MCP](#mcp)
+1. [Elastic search](#elastic-search)
 
 ## tokenization-in-llm
 Tokens are the basic building blocks that Large Language Models (LLMs) use to process and generate text. Rather than reading whole words, a model breaks your input into smaller chunks—like subwords or characters—before converting them into numerical vectors to "think" and predict the next output.
