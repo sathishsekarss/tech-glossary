@@ -8,6 +8,7 @@ Table of contents
 1. [.jks file](#.jks-file)
 1. [cos storage](#cos-storage)
 1. [SMB in windows](#smb-in-windows)
+1. [.vbs file](#vbs-file)
 
 ## .pem-file
 A PEM (Privacy-Enhanced Mail) file is a text-based container file format used to store and transmit cryptographic data, such as SSL/TLS certificates, private keys, public keys, and certificate chains.
@@ -32,3 +33,6 @@ COS storage most commonly refers to Cloud Object Storage (or specifically IBM Cl
 
 ## smb-in-windows
 SMB (Server Message Block) is a network communication protocol used to share files, printers, and other resources between devices on a network. It uses a client-server model where a client device requests access to resources hosted on a server.
+
+## vbs-file
+A .vbs file is a VBScript file: a plain text script that Windows runs through its built-in Windows Script Host (wscript.exe). You can write one in Notepad and double-click to run it.  It can start script without choosing console.
